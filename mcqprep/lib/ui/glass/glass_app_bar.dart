@@ -46,7 +46,7 @@ class GlassAppBar extends StatelessWidget implements PreferredSizeWidget {
               height: preferredSize.height,
               child: Row(
                 children: [
-                  if (leading != null) leading!,
+                  ?leading,
                   const SizedBox(width: 20),
                   Expanded(
                     child: Text(
